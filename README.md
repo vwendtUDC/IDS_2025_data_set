@@ -1,6 +1,6 @@
 # IDS 2025 ReLU-MLP Multi-Label Sequence Classifier
 
-[![Open In Colab](https://google.com)](https://google.com)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vwendtUDC/IDS_2025_data_set/blob/main/IDS2025_Colab.ipynb)
 
 PyTorch **ReLU-MLP** sequence classifier for consecutive network flow evaluation windows from the **IDS 2025** dataset. Given sliding windows of consecutive records, the model outputs a 7-dimensional probability vector across the 7 IDS 2025 classes—supporting multi-label windows where the number of co-occurring labels ($N$) is unknown or varies per window.
 
