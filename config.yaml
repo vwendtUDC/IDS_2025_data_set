@@ -1,0 +1,26 @@
+data:
+  path: "data/IDS25_full.csv"
+  target_col: "newLabel"
+  window_size: 5
+  stride: 1
+  test_size: 0.2
+  random_state: 42
+
+classes:
+  - "Normal"
+  - "Dos/DDos"
+  - "Class_3"
+  - "Class_4"
+  - "Class_5"
+  - "Class_6"
+  - "Class_7"
+
+model:
+  hidden_dims: [256, 128]
+  dropout: 0.2
+
+training:
+  batch_size: 256
+  epochs: 30
+  learning_rate: 0.001
+  checkpoint_path: "checkpoints/relu_mlp.pt"
